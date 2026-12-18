@@ -1,7 +1,7 @@
 <div align="center">
 
-[![linkedin](https://img.shields.io/badge/LinkedIn-timotheem-FFD1DC?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=FFB6C8)](https://www.linkedin.com/in/timotheem/)
-[![mail](https://img.shields.io/badge/mercier.timothee%40pm.me-FFD1DC?style=for-the-badge&logo=protonmail&logoColor=white&labelColor=FFB6C8)](mailto:mercier.timothee@pm.me)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-FFD1DC?style=for-the-badge)](https://www.linkedin.com/in/timotheem/)
+[![Mail](https://img.shields.io/badge/Mail-FFD1DC?style=for-the-badge)](mailto:t.mercier@me.com)
 
 </div>
 
